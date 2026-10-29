@@ -8,7 +8,7 @@ LG Firmware Explorer est publié sous **GPL-2.0-only**. Le texte complet est dan
 
 - Sources : [dotnet/runtime](https://github.com/dotnet/runtime), [dotnet/wpf](https://github.com/dotnet/wpf).
 - Les projets principaux utilisent une licence MIT ; le runtime comprend également des composants avec leurs propres notices.
-- La version portable autonome utilise les packs officiels .NET. Le script de publication conserve et vérifie la présence de les licences et notices tierces fournies par les packs utilisés, dans des sous-dossiers versionnés de `licenses/dotnet/`.
+- La version portable autonome utilise les packs officiels .NET. Le script de publication conserve et vérifie la présence des licences et notices tierces fournies par les packs utilisés, dans des sous-dossiers versionnés de `licenses/dotnet/`.
 
 Ces fichiers accompagnent la distribution binaire ; le SDK et le runtime ne sont pas copiés dans le dépôt source.
 
