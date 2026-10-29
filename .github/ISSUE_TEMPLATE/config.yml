@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Guide et dépannage
+    url: https://github.com/Kloups-Dev/lg-firmware-explorer/blob/main/docs/GETTING_STARTED.md
+    about: Installation, moteur externe, images et exports.
+  - name: Vulnérabilité
+    url: https://github.com/Kloups-Dev/lg-firmware-explorer/security/advisories/new
+    about: Utilisez le signalement privé pour les problèmes de sécurité.

@@ -1,0 +1,26 @@
+name: Signaler un bug
+description: Un comportement observé, avec les étapes pour le reproduire.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Merci de ne joindre aucun firmware, image LG, clé ou rapport contenant des chemins personnels. Préférez un exemple synthétique."
+  - type: input
+    id: version
+    attributes:
+      label: Version de l’application et de Windows
+      placeholder: 2.3.0 — Windows 11 x64
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Étapes et résultat observé
+      description: Décrivez aussi le résultat attendu et le module utilisé.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Indices et journal expurgé
+      description: Retirez les chemins personnels, clés et données propriétaires. Aucune pièce jointe n’est obligatoire.

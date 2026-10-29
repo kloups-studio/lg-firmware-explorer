@@ -1,0 +1,43 @@
+# Build products and local scratch
+**/bin/
+**/obj/
+artifacts/
+publish*/
+work/
+outputs/
+.vs/
+.idea/
+*.user
+*.suo
+*.log
+**/__pycache__/
+*.pyc
+
+# Engines and dependencies are supplied separately
+Engine/**
+!Engine/README.md
+Emulation/runtime/
+*.exe
+*.dll
+*.pdb
+*.zip
+*.nupkg
+
+# Never commit firmware, extracted payloads, keys, reports or generated demo data
+*.epk
+*.pak
+*.img
+*.bin
+*.lr
+*.utf
+*.sym
+*.pem
+*.key
+*.pfx
+*.p12
+*.html
+*.csv
+Extraction*/
+Demo/
+.env
+.env.*

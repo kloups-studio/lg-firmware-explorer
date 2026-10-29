@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>2.3.0</Version>
+    <AssemblyName>LG Firmware Explorer</AssemblyName>
+    <RootNamespace>LGFirmwareExplorer</RootNamespace>
+    <DefaultItemExcludes>$(DefaultItemExcludes);Tests\**;tools\**;artifacts\**</DefaultItemExcludes>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Update="Emulation/menu_runner.py" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

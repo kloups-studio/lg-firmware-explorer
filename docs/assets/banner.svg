@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="580" viewBox="0 0 1440 580" role="img" aria-labelledby="title desc">
+  <title id="title">LG Firmware Explorer</title>
+  <desc id="desc">Du firmware aux ressources. Un explorateur Windows local. Illustration originale du parcours fichiers, analyse et exports ; ce n’est pas une capture de firmware.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0d1928"/><stop offset="1" stop-color="#162d3e"/></linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#385367" opacity=".35"/></pattern>
+  </defs>
+  <rect width="1440" height="580" rx="20" fill="url(#bg)"/>
+  <rect width="1440" height="580" rx="20" fill="url(#dots)"/>
+  <path d="M 0 579 H 1440" stroke="#4cdaa5" stroke-width="5"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <rect x="62" y="56" width="176" height="30" rx="15" fill="#213e45"/>
+    <text x="150" y="76" text-anchor="middle" font-size="13" letter-spacing="2" fill="#92edc6">KLOUPS DEV</text>
+    <text x="62" y="147" font-size="25" fill="#d8e5ef">LG Firmware Explorer</text>
+    <text x="60" y="230" font-size="57" font-weight="700" fill="#ffffff">Du firmware</text>
+    <text x="60" y="297" font-size="57" font-weight="700" fill="#8ce8be">aux ressources.</text>
+    <text x="63" y="352" font-size="20" fill="#b9ccd9">Explorer. Comprendre. Comparer.</text>
+    <text x="63" y="382" font-size="20" fill="#b9ccd9">Conserver les preuves dans un rapport lisible.</text>
+    <rect x="63" y="443" width="99" height="35" rx="6" fill="#223c50"/>
+    <text x="112" y="466" text-anchor="middle" font-size="14" fill="#e0edf4">Windows</text>
+    <rect x="175" y="443" width="133" height="35" rx="6" fill="#223c50"/>
+    <text x="241" y="466" text-anchor="middle" font-size="14" fill="#e0edf4">Lecture seule</text>
+    <rect x="321" y="443" width="116" height="35" rx="6" fill="#223c50"/>
+    <text x="379" y="466" text-anchor="middle" font-size="14" fill="#e0edf4">Open source</text>
+    <g transform="translate(740 87)">
+      <rect width="632" height="389" rx="12" fill="#f8fafc" stroke="#456173" stroke-width="2"/>
+      <path d="M12 0 H620 Q632 0 632 12 V45 H0 V12 Q0 0 12 0" fill="#e8eef3"/>
+      <circle cx="24" cy="23" r="5" fill="#91a4b3"/>
+      <circle cx="42" cy="23" r="5" fill="#b8c5ce"/>
+      <text x="65" y="29" font-size="14" fill="#354f63">PARCOURS DE L’ANALYSE</text>
+      <path d="M0 83 H632 M190 83 V389" stroke="#d4dfe7"/>
+      <text x="20" y="69" font-size="13" fill="#168260" font-weight="600">EXPLORATION</text>
+      <text x="202" y="69" font-size="13" fill="#657e91">GRAPHISMES</text>
+      <text x="350" y="69" font-size="13" fill="#657e91">RAPPORT</text>
+      <g font-size="14" fill="#344e61">
+        <rect x="17" y="105" width="156" height="31" rx="4" fill="#e0efe9"/>
+        <text x="29" y="126">Contenu extrait</text>
+        <path d="M38 155 V283 M38 163 H53 M38 205 H53 M38 247 H53 M38 283 H53" fill="none" stroke="#bacbd6" stroke-width="2"/>
+        <text x="64" y="168">Application</text>
+        <text x="64" y="210">Images</text>
+        <text x="64" y="252">Symboles</text>
+        <text x="64" y="288">Inventaire</text>
+      </g>
+      <rect x="211" y="104" width="399" height="137" rx="6" fill="#edf3f6"/>
+      <g transform="translate(228 122)">
+        <rect width="107" height="98" rx="5" fill="#fff" stroke="#d0dfe7"/>
+        <path d="M22 64 L44 26 L65 57 L81 36 L92 75 H14Z" fill="#46aa87"/>
+        <circle cx="79" cy="22" r="8" fill="#86c9ad"/>
+        <rect x="122" width="107" height="98" rx="5" fill="#fff" stroke="#d0dfe7"/>
+        <rect x="142" y="21" width="65" height="57" rx="8" fill="#417895"/>
+        <path d="M155 48 H193 M174 30 V67" stroke="#daebf3" stroke-width="6"/>
+        <rect x="244" width="107" height="98" rx="5" fill="#fff" stroke="#d0dfe7"/>
+        <circle cx="298" cy="49" r="31" fill="#173b53"/>
+        <path d="M282 49 L294 60 L316 36" stroke="#86e2b6" stroke-width="6" fill="none"/>
+      </g>
+      <rect x="212" y="260" width="398" height="97" rx="6" fill="#fff" stroke="#d0dfe7"/>
+      <text x="229" y="286" font-size="14" fill="#29495e" font-weight="600">Des résultats traçables</text>
+      <text x="229" y="311" font-size="13" fill="#698294">Formats · indices · empreintes SHA-256</text>
+      <path d="M230 330 H445" stroke="#d6e3ea" stroke-width="6" stroke-linecap="round"/>
+      <rect x="489" y="316" width="103" height="26" rx="5" fill="#dcf2e6"/>
+      <text x="541" y="334" font-size="12" text-anchor="middle" fill="#247954">EXPORT HTML</text>
+    </g>
+    <text x="1370" y="531" text-anchor="end" font-size="13" fill="#89a7b9">OpenLGTV / epk2extract · C# / WPF · Analyse locale</text>
+  </g>
+</svg>

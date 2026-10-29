@@ -1,0 +1,56 @@
+name: Publish preview
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing version tag, for example v2.3.0
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.event.inputs.tag || github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: windows-2022
+    permissions:
+      contents: write
+    env:
+      RELEASE_TAG: ${{ github.event.inputs.tag || github.ref_name }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.inputs.tag || github.ref }}
+      - uses: actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68 # v6.0.0
+        with:
+          dotnet-version: 8.0.x
+      - name: Validate version
+        shell: pwsh
+        run: |
+          [xml]$project = Get-Content LGFirmwareExplorer.csproj -Raw
+          if ($env:RELEASE_TAG -ne ('v' + $project.Project.PropertyGroup.Version)) { throw 'Tag and project version differ.' }
+      - name: Run public checks
+        shell: pwsh
+        run: |
+          dotnet run --project Tests/GraphicsChecks.csproj -c Release -- --synthetic
+          if ($LASTEXITCODE -ne 0) { throw 'Graphics checks failed.' }
+          dotnet run --project Tests/PublicChecks.csproj -c Release
+          if ($LASTEXITCODE -ne 0) { throw 'Exploration checks failed.' }
+      - name: Create standalone package
+        shell: pwsh
+        run: ./tools/Publish.ps1 -Version ($env:RELEASE_TAG.Substring(1))
+      - name: Publish preview with download and checksum
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $assets = @(Get-ChildItem artifacts/*.zip,artifacts/*.sha256 | Select-Object -ExpandProperty FullName)
+          gh release create $env:RELEASE_TAG @assets --verify-tag --prerelease --title "LG Firmware Explorer $env:RELEASE_TAG — Windows preview" --notes-file .github/RELEASE_NOTES.md
+          if ($LASTEXITCODE -ne 0) { throw 'Release creation failed.' }
